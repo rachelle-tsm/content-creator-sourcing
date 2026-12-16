@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rachelle Faith — Travel UGC Creator</title>
+<meta name="claude:search" content="A one-page portfolio for a travel and hospitality UGC creator. Visitors watch vertical videos of rentals and destinations, swipe through a gallery of taped photo prints, and see services and contact details. Bright paper background with periwinkle and coral accents, like a creator media kit.">
+<meta name="description" content="Travel and hospitality UGC by Rachelle Faith: short-form videos and photos for hotels, rentals, restaurants and tour operators to post on their own pages and run as ads.">
+<meta property="og:title" content="Rachelle Faith — Travel UGC Creator">
+<meta property="og:description" content="Short-form videos and photos for stays, food and experiences, made for your page and your ads.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero-aruba.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+/* Layout: matches the UGC portfolio — dark top strip, paper hero with tilted phone frame, scrolling format strip, filterable reel rail, line-grid service cards, dark outcomes band, contact with stroked accent word, floating email pill. Single light theme, by brand choice. */
+:root{
+  --ink:#14141f; --paper:#f6f3ec; --paper-2:#ece7dc; --white:#ffffff;
+  --peri:#7b74f2; --peri-deep:#4c3fa8; --coral:#ff6a4d; --green:#2fbf71;
+  --line:rgba(20,20,31,.14); --soft:rgba(20,20,31,.62); --radius:18px;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --body:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --label:"Manrope","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1;letter-spacing:-.01em;text-wrap:balance;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--peri);outline-offset:3px}
+.tag{font-family:var(--label);font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--peri-deep)}
+.accent{color:var(--peri)}
+
+/* Top strip */
+.topbar{background:var(--ink);color:var(--paper)}
+.topbar .wrap{padding-block:9px;text-align:center;font-family:var(--label);font-size:.78rem;font-weight:600;letter-spacing:.04em}
+.topbar b{color:var(--peri)}
+
+/* Nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:rgba(246,243,236,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font-family:var(--display);font-size:1.15rem;text-transform:uppercase}
+.brand span{color:var(--peri)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-family:var(--label);font-weight:700;font-size:.85rem}
+.nav ul a:hover{color:var(--peri-deep)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--label);font-weight:800;font-size:.85rem;padding:13px 22px;border-radius:100px;border:1.5px solid var(--ink);transition:transform .18s,background .18s,color .18s,border-color .18s;cursor:pointer;white-space:nowrap}
+.btn-solid{background:var(--ink);color:var(--paper)}
+.btn-solid:hover{background:var(--peri);border-color:var(--peri);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+.btn-sm{padding:10px 16px;font-size:.78rem}
+
+/* Hero */
+.hero .wrap{padding-block:clamp(44px,7vw,92px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,80px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-family:var(--label);font-size:.78rem;font-weight:700;width:fit-content;max-width:100%}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(47,191,113,.18);flex:none}
+.hero-copy{display:grid;gap:22px;min-width:0}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem)}
+.hero h1 small{display:block;font-size:.58em;color:var(--peri);margin-top:.12em}
+.sub{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--soft);max-width:48ch;margin:0}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.niches{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:10px;padding-top:22px;border-top:1px solid var(--line)}
+.niche b{font-family:var(--display);font-size:1.15rem;display:block;text-transform:uppercase;font-weight:400}
+.niche span{font-family:var(--label);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+
+.stage{position:relative;display:flex;justify-content:center;padding:10px 30px 30px}
+.phone{position:relative;width:min(290px,72vw);aspect-ratio:9/18.5;border:8px solid var(--ink);border-radius:38px;overflow:hidden;transform:rotate(3deg);box-shadow:0 30px 60px -20px rgba(20,20,31,.45);background:var(--peri)}
+.phone::before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:72px;height:18px;background:var(--ink);border-radius:100px;z-index:2}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.phone .badge{position:absolute;left:14px;right:14px;bottom:16px;background:rgba(20,20,31,.6);backdrop-filter:blur(6px);color:#fff;border-radius:12px;padding:10px 12px;font-family:var(--label);font-size:.7rem;font-weight:700;display:flex;justify-content:space-between;gap:8px}
+.float{position:absolute;background:var(--white);border:1.5px solid var(--ink);border-radius:14px;padding:10px 14px;font-family:var(--label);font-size:.78rem;font-weight:700;box-shadow:6px 6px 0 var(--ink);display:flex;align-items:center;gap:10px}
+.float-1{left:-6px;top:22%;transform:rotate(-4deg)}
+.float-2{right:-4px;bottom:16%;transform:rotate(3deg)}
+.float .av{width:30px;height:30px;border-radius:9px;background:var(--peri);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:.8rem}
+.float small{display:block;font-weight:600;color:var(--soft);font-size:.68rem}
+.float .flag{display:block;width:36px;height:24px;border-radius:4px;overflow:hidden;border:1px solid var(--line);flex:none}
+.float .flag svg{display:block;width:100%;height:100%}
+
+/* Marquee */
+.marquee{background:var(--peri);color:var(--white);overflow:hidden;border-block:1.5px solid var(--ink)}
+.track{display:flex;width:max-content;animation:scroll 32s linear infinite}
+.track span{font-family:var(--display);text-transform:uppercase;font-size:1.05rem;padding:14px 22px;white-space:nowrap;display:flex;align-items:center;gap:22px}
+.track span::after{content:"✦";color:var(--ink);font-size:.8rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{scroll-margin-top:70px}
+.sec .wrap{padding-block:clamp(64px,9vw,112px);display:grid;gap:clamp(28px,4vw,44px)}
+.sec.tint{background:var(--paper-2)}
+#photos{overflow-x:clip}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:14px 48px;align-items:end}
+.sec-head .t{display:grid;gap:12px}
+.sec-head h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+.sec-head p{margin:0;max-width:40ch;color:var(--soft)}
+
+/* Reel rail */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filter{font-family:var(--label);font-weight:700;font-size:.82rem;padding:9px 16px;border-radius:100px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.rail{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.reel{margin:0;display:grid;gap:12px;align-content:start}
+.reel .thumb{position:relative;display:block;aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;border:1.5px solid var(--ink);background:var(--ink);color:inherit;text-decoration:none}
+.reel .fallback{position:absolute;inset:0;display:grid;place-items:center;padding:18px;text-align:center;background:linear-gradient(160deg,var(--peri) 0%,var(--peri-deep) 100%);color:#fff}
+.reel .fallback b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.05rem;line-height:1.1}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s}
+.reel:hover img{transform:scale(1.05)}
+.reel .thumb:focus-visible{outline:3px solid var(--peri);outline-offset:3px}
+.reel .cat{position:absolute;left:10px;top:10px;background:var(--white);color:var(--ink);font-family:var(--label);font-weight:800;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:100px}
+.reel .play{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:var(--peri);display:grid;place-items:center;color:#fff}
+.reel .play svg{width:13px;height:13px;margin-left:2px}
+.reel figcaption{font-weight:700;line-height:1.3}
+.reel figcaption small{display:block;font-family:var(--label);font-weight:600;color:var(--soft);font-size:.78rem;margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips .lbl{font-family:var(--label);font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-right:6px}
+.chip{font-family:var(--label);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;border:1px solid var(--line);border-radius:100px;padding:9px 16px;background:var(--white)}
+.rail-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding-top:24px;border-top:1px solid var(--line)}
+
+/* Photos */
+/* Scroll strip: taped prints in a horizontal, snap-scrolling row that bleeds to the page edges */
+.strip{display:flex;gap:clamp(18px,2.4vw,32px);list-style:none;margin:0;padding:22px max(20px,calc((100vw - 1180px)/2 + 20px)) 34px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(20px,calc((100vw - 1180px)/2 + 20px));scrollbar-width:none;cursor:grab;width:100vw;margin-inline:calc(50% - 50vw)}
+.strip::-webkit-scrollbar{display:none}.strip.dragging{cursor:grabbing;scroll-snap-type:none}.strip.dragging .ph{pointer-events:none}
+.strip li{flex:0 0 clamp(230px,24vw,300px);scroll-snap-align:start;transform:rotate(var(--r));transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.strip li:hover,.strip li:focus-within{transform:rotate(0deg) translateY(-6px)}
+.ph{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
+.ph .frame{position:relative;display:block;background:var(--white);padding:clamp(6px,.9vw,11px) clamp(6px,.9vw,11px) clamp(26px,3.2vw,40px);border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(20,20,31,.85);transition:box-shadow .3s}
+.strip li:hover .frame,.ph:focus-visible .frame{box-shadow:10px 10px 0 var(--peri)}
+.ph .frame::before{content:"";position:absolute;top:-12px;left:50%;width:38%;height:24px;transform:translateX(-50%) rotate(var(--tr,-3deg));background:var(--tape,var(--peri));opacity:.78;z-index:2;mix-blend-mode:multiply}
+.ph img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.ph .cap{position:absolute;left:clamp(6px,.9vw,11px);right:clamp(6px,.9vw,11px);bottom:0;height:clamp(26px,3.2vw,40px);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ph .cap b{font-family:var(--label);font-weight:800;font-size:clamp(.56rem,.9vw,.72rem);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ph .cap i{font-style:normal;color:var(--peri-deep);display:grid;place-items:center;flex:none}
+.ph .cap svg{width:14px;height:14px}
+.ph-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .15s,background .15s,color .15s}
+.arrows button:hover{background:var(--ink);color:var(--paper)}
+.arrows button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.arrows button:disabled{opacity:.35;cursor:default;background:var(--white);color:var(--ink)}
+.arrows svg{width:18px;height:18px}
+.progress{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.progress span{display:block;height:100%;width:30%;background:var(--ink);border-radius:3px;transform-origin:left;transition:margin-left .15s}
+.ph-note{font-family:var(--label);font-size:.8rem;font-weight:600;color:var(--soft);margin:0}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(20,20,31,.92);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:calc(20px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb figure{margin:0;display:grid;justify-items:center;gap:12px;min-width:0}
+.lb img{max-height:min(82vh,900px);max-width:100%;width:auto;border-radius:14px;border:1.5px solid var(--paper)}
+.lb figcaption{color:var(--paper);font-family:var(--label);font-weight:700;font-size:.85rem;text-align:center}
+.lb figcaption span{color:rgba(246,243,236,.6);margin-left:8px}
+.lb button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--paper);background:transparent;color:var(--paper);font-size:1.4rem;line-height:1;cursor:pointer}
+.lb button:hover{background:var(--peri);border-color:var(--peri)}
+.lb[hidden]{display:none}
+.vm{position:fixed;inset:0;z-index:21;background:rgba(20,20,31,.92);display:grid;place-items:center;align-content:center;gap:14px;padding:calc(64px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.vm[hidden]{display:none}
+.vm .screen{position:relative;height:min(78vh,820px);aspect-ratio:9/16;max-width:100%;border-radius:18px;overflow:hidden;border:1.5px solid var(--paper);background:#000}
+.vm iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vm .vt{color:var(--paper);font-family:var(--label);font-weight:700;font-size:.9rem;display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center}
+.vm .vt a{color:var(--peri);text-decoration:underline;text-underline-offset:3px}
+.vm .x{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px));width:48px;height:48px;border-radius:50%;border:1.5px solid var(--paper);background:transparent;color:var(--paper);font-size:1.4rem;line-height:1;cursor:pointer}
+.vm .x:hover{background:var(--peri);border-color:var(--peri)}
+.lb .x{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+
+/* Services */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.step{background:var(--paper);padding:34px 28px;display:grid;gap:12px;align-content:start}
+.num{font-family:var(--label);font-weight:800;font-size:.8rem;color:var(--peri-deep)}
+.step h3{font-size:1.35rem;line-height:1.1}
+.step p{margin:0;color:var(--soft);font-size:.95rem}
+
+/* Dark band */
+.dark{background:var(--ink);color:var(--paper)}
+.dark .tag{color:var(--peri)}
+.dark .sec-head p{color:rgba(246,243,236,.65)}
+.outcomes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.out{background:rgba(246,243,236,.05);border:1px solid rgba(246,243,236,.16);border-radius:var(--radius);padding:30px;display:grid;gap:14px;align-content:start}
+.out .ic{width:46px;height:46px;border-radius:12px;background:var(--peri);display:grid;place-items:center;color:#fff}
+.out .ic.c{background:var(--coral)}
+.out .ic svg{width:22px;height:22px}
+.out h3{font-size:clamp(1.5rem,2.6vw,2rem)}
+.out p{margin:0;color:rgba(246,243,236,.75)}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,80px);align-items:center}
+.contact-copy{display:grid;gap:22px;min-width:0}
+.contact h2{font-size:clamp(2.4rem,5.4vw,4.4rem)}
+.contact h2 .stroke{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.mailcard{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--white);border:1.5px solid var(--ink);border-radius:var(--radius);padding:16px 16px 16px 20px;box-shadow:6px 6px 0 var(--ink);width:fit-content;max-width:100%}
+.mailcard .addr{font-weight:700;font-size:1.05rem;user-select:all;overflow-wrap:anywhere}
+.copy{font-family:var(--label);font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--ink);background:var(--peri);color:#fff;border-radius:100px;padding:9px 14px;cursor:pointer}
+.copy:hover{background:var(--ink)}
+.socials{display:flex;gap:10px}
+.socials a{width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;transition:background .18s,color .18s}
+.socials a:hover{background:var(--ink);color:var(--paper)}
+.socials svg{width:19px;height:19px}
+.contact .phone{transform:rotate(-3deg);background:var(--coral)}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--label);font-size:.8rem;font-weight:600;color:var(--soft)}
+
+/* Floating email */
+.fab{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:7;background:var(--peri);color:#fff;border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-family:var(--label);font-weight:800;font-size:.82rem;border-radius:100px;padding:12px 18px;display:flex;align-items:center;gap:8px}
+.fab:hover{background:var(--peri-deep)}
+.fab svg{width:16px;height:16px}
+
+@media (max-width:940px){
+  .nav ul{display:none}
+  .hero .wrap,.contact{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .outcomes{grid-template-columns:1fr}
+  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding-inline:max(20px,env(safe-area-inset-left,0px));padding-bottom:6px;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .reel{flex:0 0 min(44vw,220px);scroll-snap-align:start}
+  .strip li{flex-basis:min(68vw,280px)}
+
+
+  .ph .frame{box-shadow:4px 4px 0 rgba(20,20,31,.85)}
+  .ph .frame::before{height:18px;top:-9px}
+
+  .lb{grid-template-columns:1fr;grid-template-rows:1fr auto}
+  .lb .prev,.lb .next{display:none}
+}
+@media (max-width:520px){.float{display:none}.fab span{display:none}.fab{padding:13px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">Travel &amp; hospitality UGC · Content for your page · <b>rachelle@trendsetmedia.ca</b></div></div>
+
+<nav class="nav" aria-label="Page">
+  <div class="wrap">
+    <a class="brand" href="#top">Rachelle <span>Faith</span></a>
+    <ul><li><a href="#work">Content</a></li><li><a href="#photos">Photos</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact me</a></li></ul>
+    <a class="btn btn-solid btn-sm" href="#contact">Let’s work together</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="dot"></span>Booking travel &amp; hospitality UGC</span>
+      <h1>Travel UGC creator<small>for stays, food &amp; experiences</small></h1>
+      <p class="sub">Hi, I’m Rachelle. I film short-form videos and photos for hotels, rentals, restaurants and tour operators, made for you to post on your own page and run as ads.</p>
+      <div class="ctas"><a class="btn btn-solid" href="#contact">Let’s create →</a><a class="btn btn-ghost" href="#work">See my work</a></div>
+      <div class="niches">
+        <div class="niche"><b>Stays</b><span>Airbnbs &amp; rentals</span></div>
+        <div class="niche"><b>Food</b><span>Restaurants &amp; spots</span></div>
+        <div class="niche"><b>Experiences</b><span>Tours &amp; charters</span></div>
+        <div class="niche"><b>Guides</b><span>Itineraries</span></div>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="phone"><img src="images/hero-aruba.jpg" alt="Rachelle Faith on the beach in front of a resort at Palm Beach, Aruba" style="object-position:55% 50%"><div class="badge"><span>Resort stay</span><span>Ready to post</span></div></div>
+      <div class="float float-1"><span class="av">RF</span><div>Rachelle Faith<small>Travel UGC creator</small></div></div>
+      <div class="float float-2"><span class="flag" role="img" aria-label="Flag of Aruba"><svg viewBox="0 0 27 18" preserveAspectRatio="none"><rect width="27" height="18" fill="#418FDE"/><rect y="12" width="27" height="1" fill="#FBE122"/><rect y="14" width="27" height="1" fill="#FBE122"/><path d="M5.30 1.00 L6.35 4.25 L9.60 5.30 L6.35 6.35 L5.30 9.60 L4.25 6.35 L1.00 5.30 L4.25 4.25Z" fill="#EF3340" stroke="#fff" stroke-width=".55" stroke-linejoin="miter" paint-order="stroke"/></svg></span><div>Palm Beach Noord<small>Aruba</small></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Property walk-through</span><span>Things to do nearby</span><span>Trending sounds</span><span>POV</span><span>Amenities tour</span><span>Itineraries</span><span>Ad-ready edits</span><span>Raw footage</span>
+  <span>Property walk-through</span><span>Things to do nearby</span><span>Trending sounds</span><span>POV</span><span>Amenities tour</span><span>Itineraries</span><span>Ad-ready edits</span><span>Raw footage</span>
+</div></div>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="t"><span class="tag">Video gallery</span><h2>A showcase of my <span class="accent">UGC</span></h2></div>
+      <p>Vertical videos filmed on location, edited to post from your brand’s TikTok, Reels or ads.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter videos">
+      <button type="button" class="filter" data-f="all" aria-pressed="true">All</button>
+      <button type="button" class="filter" data-f="stay" aria-pressed="false">Stays</button>
+      <button type="button" class="filter" data-f="trip" aria-pressed="false">Travel &amp; destinations</button>
+    </div>
+    <div class="rail">
+      <figure class="reel" data-c="trip"><a class="thumb" href="https://vimeo.com/1241117606" target="_blank" rel="noopener" data-vid="1241117606" data-title="Things to do in YVR" aria-label="Play video: Things to do in YVR"><span class="fallback" aria-hidden="true"><b>Things to do in YVR</b></span><img src="https://i.vimeocdn.com/video/2219057346-11107e2e83cbad8492bd9d5c4e5889661afd5a253bdc6a3e4ba38a0050c997f5-d?f=webp&region=us" alt="" loading="lazy"><span class="cat">Guide</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a><figcaption>Things to do in YVR<small>Vancouver, BC</small></figcaption></figure>
+      <figure class="reel" data-c="stay"><a class="thumb" href="https://vimeo.com/1241110259" target="_blank" rel="noopener" data-vid="1241110259" data-title="Montréal Airbnb" aria-label="Play video: Montréal Airbnb"><span class="fallback" aria-hidden="true"><b>Montréal Airbnb</b></span><img src="https://i.vimeocdn.com/video/2219048599-01b62664da968ac78e794ed822d499352a41ded23a873048a98c41275d191c37-d?f=webp&region=us" alt="" loading="lazy"><span class="cat">Stay</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a><figcaption>Montréal Airbnb<small>Montréal, QC</small></figcaption></figure>
+      <figure class="reel" data-c="stay"><a class="thumb" href="https://vimeo.com/1241116111" target="_blank" rel="noopener" data-vid="1241116111" data-title="Aruba Airbnb" aria-label="Play video: Aruba Airbnb"><span class="fallback" aria-hidden="true"><b>Aruba Airbnb</b></span><img src="https://i.vimeocdn.com/video/2219055545-e2cb6d4b0a121e565ed366a5049197e2fe5049202f26a188c0f0aa8a689b3d6f-d?f=webp&region=us" alt="" loading="lazy"><span class="cat">Stay</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a><figcaption>Aruba Airbnb<small>Aruba</small></figcaption></figure>
+      <figure class="reel" data-c="stay"><a class="thumb" href="https://vimeo.com/1241099858" target="_blank" rel="noopener" data-vid="1241099858" data-title="Ontario Airbnb" aria-label="Play video: Ontario Airbnb"><span class="fallback" aria-hidden="true"><b>Ontario Airbnb</b></span><img src="https://i.vimeocdn.com/video/2219036937-367bcd5426b1c2c5d9f7a0768162d6503b2db5ae8887fd4052a05530ad710278-d?f=webp&region=us" alt="" loading="lazy"><span class="cat">Stay</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a><figcaption>Ontario Airbnb<small>Ontario</small></figcaption></figure>
+      <figure class="reel" data-c="trip"><a class="thumb" href="https://vimeo.com/1241098216" target="_blank" rel="noopener" data-vid="1241098216" data-title="Arubaholic" aria-label="Play video: Arubaholic"><span class="fallback" aria-hidden="true"><b>Arubaholic</b></span><img src="https://i.vimeocdn.com/video/2219034957-778f82a658151c9a33c9962b9011f1ce8a9f3d26acfcc6affc97950b4b68838b-d?f=webp&region=us" alt="" loading="lazy"><span class="cat">Destination</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a><figcaption>Arubaholic<small>Aruba</small></figcaption></figure>
+      <figure class="reel" data-c="trip"><a class="thumb" href="https://vimeo.com/1241098214" target="_blank" rel="noopener" data-vid="1241098214" data-title="Luggage" aria-label="Play video: Luggage"><span class="fallback" aria-hidden="true"><b>Luggage</b></span><img src="https://i.vimeocdn.com/video/2219035027-e7bc7662b07fcd66641c4a9a9c98b45554d6e69eb09fd29edc8ce297cf312773-d?f=webp&region=us" alt="" loading="lazy"><span class="cat">Product</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></a><figcaption>Luggage<small>Travel gear</small></figcaption></figure>
+    </div>
+    <div class="rail-foot">
+      <div class="chips"><span class="lbl">Formats</span><span class="chip">Property walk-through</span><span class="chip">Things to do nearby</span><span class="chip">Trending sounds</span><span class="chip">POV</span><span class="chip">Amenities tour</span></div>
+      <a class="btn btn-solid" href="#contact">Get a quote →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="photos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="t"><span class="tag">Stills</span><h2>Photo <span class="accent">gallery</span></h2></div>
+      <p>Lifestyle and property photos for your listings, feed and ads.</p>
+    </div>
+    <div class="ph-bar">
+      <p class="ph-note">Swipe or scroll to browse. Tap any photo to view it full size.</p>
+      <div class="arrows"><button type="button" class="s-prev" aria-label="Scroll photos left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="s-next" aria-label="Scroll photos right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <ul class="strip" aria-label="Photo gallery, scrolls sideways">
+      <li style="--r:-5deg"><button type="button" class="ph" data-i="0" style="--tape:var(--peri);--tr:-4deg"><span class="frame"><img src="images/g-bedroom.jpg" alt="Reading on a white bed in a softly lit bedroom" loading="lazy"><span class="cap"><b>Bedroom</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:2.5deg"><button type="button" class="ph" data-i="1" style="--tape:var(--coral);--tr:3deg"><span class="frame"><img src="images/g-front-porch.jpg" alt="Relaxing on a cushioned bench on a covered front porch" loading="lazy"><span class="cap"><b>Front porch</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:-3deg"><button type="button" class="ph" data-i="2" style="--tape:var(--peri);--tr:2deg"><span class="frame"><img src="images/g-living-room.jpg" alt="Lounging on a sectional sofa in a bright living room" loading="lazy"><span class="cap"><b>Living room</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:3.5deg"><button type="button" class="ph" data-i="3" style="--tape:var(--coral);--tr:-5deg"><span class="frame"><img src="images/g-courtyard-pool.jpg" alt="Laptop on a table facing a courtyard pool with yellow chairs and string lights" loading="lazy"><span class="cap"><b>Courtyard pool</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:-2deg"><button type="button" class="ph" data-i="4" style="--tape:var(--peri);--tr:4deg"><span class="frame"><img src="images/g-garden.jpg" alt="Hammock under palm trees in a landscaped garden" loading="lazy"><span class="cap"><b>Garden</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:4deg"><button type="button" class="ph" data-i="5" style="--tape:var(--coral);--tr:-2deg"><span class="frame"><img src="images/g-palm-beach.jpg" alt="Rachelle Faith on the beach in front of a resort at Palm Beach, Aruba" loading="lazy"><span class="cap"><b>Palm Beach · Aruba</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:-5deg"><button type="button" class="ph" data-i="6" style="--tape:var(--peri);--tr:-4deg"><span class="frame"><img src="images/g-sunset.jpg" alt="Sunset over the ocean with sailboats on the horizon" loading="lazy"><span class="cap"><b>Sunset</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:2.5deg"><button type="button" class="ph" data-i="7" style="--tape:var(--coral);--tr:3deg"><span class="frame"><img src="images/g-hotel-lobby.jpg" alt="Hanging vines filling a tall hotel atrium" loading="lazy"><span class="cap"><b>Hotel lobby</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:-3deg"><button type="button" class="ph" data-i="8" style="--tape:var(--peri);--tr:2deg"><span class="frame"><img src="images/g-resort-grounds.jpg" alt="Wooden footbridge over a pool leading to palm-lined resort grounds" loading="lazy"><span class="cap"><b>Resort grounds</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:3.5deg"><button type="button" class="ph" data-i="9" style="--tape:var(--coral);--tr:-5deg"><span class="frame"><img src="images/g-blau-varadero.jpg" alt="Rachelle Faith walking through the gardens at Blau Varadero resort" loading="lazy"><span class="cap"><b>Blau Varadero · Cuba</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:-2deg"><button type="button" class="ph" data-i="10" style="--tape:var(--peri);--tr:4deg"><span class="frame"><img src="images/g-outdoor-space.jpg" alt="Covered wooden porch with outdoor seating" loading="lazy"><span class="cap"><b>Outdoor space</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+      <li style="--r:4deg"><button type="button" class="ph" data-i="11" style="--tape:var(--coral);--tr:-2deg"><span class="frame"><img src="images/g-local-attraction.jpg" alt="Blue and gold macaw at a local attraction" loading="lazy"><span class="cap"><b>Local attraction</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></span></span></button></li>
+    </ul>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="t"><span class="tag">Services</span><h2>What I can <span class="accent">do for you</span></h2></div>
+      <p>You get the files and the rights to post them. Book one shoot or a monthly package.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="num">01</span><h3>UGC videos</h3><p>Walk-throughs, POVs, amenity tours and things-to-do videos, edited with hooks, captions and trending sounds.</p></div>
+      <div class="step"><span class="num">02</span><h3>Photos</h3><p>Lifestyle and property stills for your listing, website and social feed.</p></div>
+      <div class="step"><span class="num">03</span><h3>Monthly content packages</h3><p>A steady batch of videos and photos each month, planned so your feed stays consistent.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="t"><span class="tag">The result</span><h2>How does this help you?</h2></div>
+      <p>Content made to sell your stay or experience, posted where your guests already follow you.</p>
+    </div>
+    <div class="outcomes">
+      <div class="out"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 13"/></svg></span><h3>More bookings</h3><p>Guests see the space, the amenities and what’s nearby, so they book with confidence.</p></div>
+      <div class="out"><span class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Content for your channels</h3><p>Natural, creator-style content for your page and ads, without hiring a production crew.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap contact">
+    <div class="contact-copy">
+      <span class="tag">Contact me</span>
+      <h2>Let’s make content for <span class="stroke">your page</span></h2>
+      <p class="sub">Tell me about your stay, restaurant or experience and what you need filmed. I’ll get back to you within 1–2 business days.</p>
+      <div class="mailcard"><span class="addr">rachelle@trendsetmedia.ca</span><button type="button" class="copy">Copy email</button></div>
+      <nav class="socials" aria-label="Social profiles">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.7 4 3.9v3.2c-1.5 0-2.8-.4-4-1.2v6.3c0 3.3-2.6 5.8-5.8 5.8S5 18.5 5 15.2s2.6-5.8 5.8-5.8c.3 0 .6 0 .9.1v3.3a2.6 2.6 0 1 0 1.8 2.5V3h3.1z"/></svg></a>
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a>
+      </nav>
+    </div>
+    <div class="stage"><div class="phone"><img src="images/contact-cuba.jpg" alt="Rachelle Faith walking through the gardens at Blau Varadero resort in Cuba" loading="lazy"><div class="badge"><span>Resort stay</span><span>Ready to post</span></div></div><div class="float float-2"><span class="flag" role="img" aria-label="Flag of Cuba"><svg viewBox="0 0 30 15" preserveAspectRatio="none"><rect width="30" height="15" fill="#fff"/><rect width="30" height="3" fill="#002A8F"/><rect y="6" width="30" height="3" fill="#002A8F"/><rect y="12" width="30" height="3" fill="#002A8F"/><path d="M0 0 L12.99 7.5 L0 15Z" fill="#CF142B"/><path d="M4.33 5.05 L4.88 6.74 L6.66 6.74 L5.22 7.79 L5.77 9.48 L4.33 8.44 L2.89 9.48 L3.44 7.79 L2.00 6.74 L3.78 6.74Z" fill="#fff"/></svg></span><div>Blau Varadero<small>Varadero, Cuba</small></div></div></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Rachelle Faith</span><span>rachelle@trendsetmedia.ca</span></div></footer>
+
+<a class="fab" href="#contact" aria-label="Contact Rachelle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Work with me</span></a>
+
+<div class="vm" id="vm" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+  <div class="screen" id="vm-screen"></div>
+  <div class="vt"><span id="vm-title"></span><a id="vm-link" href="#" target="_blank" rel="noopener">Watch on Vimeo ↗</a></div>
+  <button type="button" class="x" aria-label="Close video">×</button>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button type="button" class="prev" aria-label="Previous photo">‹</button>
+  <figure><img id="lb-img" src="" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button type="button" class="next" aria-label="Next photo">›</button>
+  <button type="button" class="x" aria-label="Close">×</button>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.previousElementSibling, lbl=b.textContent;
+  const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent=lbl,1600)};
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'};
+  try{navigator.clipboard.writeText(t.textContent).then(done,sel)}catch(e){sel()}
+}));
+const fs=document.querySelectorAll('.filter');
+fs.forEach(f=>f.addEventListener('click',()=>{
+  fs.forEach(x=>x.setAttribute('aria-pressed',x===f));
+  document.querySelectorAll('.reel').forEach(r=>r.hidden=!(f.dataset.f==='all'||r.dataset.c===f.dataset.f));
+}));
+const phs=[...document.querySelectorAll('.ph')],lbx=document.getElementById('lb'),li=document.getElementById('lb-img'),lc=document.getElementById('lb-cap');let cur=0,last=null;
+function show(i){cur=(i+phs.length)%phs.length;const im=phs[cur].querySelector('img');li.src=im.currentSrc||im.src;li.alt=im.alt;lc.innerHTML=phs[cur].querySelector('b').textContent+'<span>'+(cur+1)+' / '+phs.length+'</span>'}
+function openLb(i){last=document.activeElement;show(i);lbx.hidden=false;document.body.style.overflow='hidden';lbx.querySelector('.x').focus()}
+function closeLb(){lbx.hidden=true;document.body.style.overflow='';last&&last.focus()}
+phs.forEach((p,i)=>p.addEventListener('click',()=>openLb(i)));
+lbx.querySelector('.prev').onclick=()=>show(cur-1);lbx.querySelector('.next').onclick=()=>show(cur+1);lbx.querySelector('.x').onclick=closeLb;
+lbx.addEventListener('click',e=>{if(e.target===lbx)closeLb()});
+document.addEventListener('keydown',e=>{if(lbx.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=0;lbx.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lbx.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(cur+(d<0?1:-1))});
+const strip=document.querySelector('.strip'),sp=document.querySelector('.s-prev'),sn=document.querySelector('.s-next'),bar=document.querySelector('.progress span');
+function step(){const li=strip.querySelector('li');return li?li.getBoundingClientRect().width+parseFloat(getComputedStyle(strip).columnGap||24):300}
+sp.onclick=()=>strip.scrollBy({left:-step(),behavior:'smooth'});sn.onclick=()=>strip.scrollBy({left:step(),behavior:'smooth'});
+function upd(){const m=strip.scrollWidth-strip.clientWidth;const f=m>0?strip.scrollLeft/m:0;const w=m>0?strip.clientWidth/strip.scrollWidth:1;bar.style.width=(w*100)+'%';bar.style.marginLeft=(f*(1-w)*100)+'%';sp.disabled=strip.scrollLeft<4;sn.disabled=strip.scrollLeft>m-4}
+strip.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+let dx=0,sl=0,down=false,moved=false;
+strip.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;dx=e.clientX;sl=strip.scrollLeft});
+addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-dx;if(Math.abs(d)>5){moved=true;strip.classList.add('dragging')}if(moved)strip.scrollLeft=sl-d});
+addEventListener('pointerup',()=>{if(!down)return;down=false;if(moved){strip.classList.remove('dragging');const s=step();strip.scrollTo({left:Math.round(strip.scrollLeft/s)*s,behavior:'smooth'})}});
+document.querySelectorAll('.reel img').forEach(im=>{const kill=()=>im.remove();if(im.complete&&!im.naturalWidth)kill();else im.addEventListener('error',kill)});
+const vm=document.getElementById('vm'),vs=document.getElementById('vm-screen');let vlast=null;
+function closeVm(){vm.hidden=true;vs.innerHTML='';document.body.style.overflow='';vlast&&vlast.focus()}
+document.querySelectorAll('.reel .thumb').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();vlast=a;const id=a.dataset.vid;
+  vs.innerHTML='<iframe src="https://player.vimeo.com/video/'+id+'?autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="'+a.dataset.title+'"></iframe>';
+  document.getElementById('vm-title').textContent=a.dataset.title;document.getElementById('vm-link').href='https://vimeo.com/'+id;
+  vm.hidden=false;document.body.style.overflow='hidden';vm.querySelector('.x').focus()}));
+vm.querySelector('.x').onclick=closeVm;vm.addEventListener('click',e=>{if(e.target===vm)closeVm()});
+document.addEventListener('keydown',e=>{if(!vm.hidden&&e.key==='Escape')closeVm()});
+</script>
+</body>
+</html>
